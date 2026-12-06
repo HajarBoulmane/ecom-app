@@ -140,15 +140,15 @@ Displays the list of orders, including order ID, date, status, and number of pro
 Displays detailed information about a selected order, including its associated products and total amount.
 
 <p align="center">
-  <img src="screens/order-details.png" width="850" alt="Order Details">
+  <img src="screens/order_details.png" width="850" alt="Order Details">
 </p>
 
 ### 4. Keycloak Authentication
 
-Login interface provided by Keycloak for user authentication.
+User authentication.
 
 <p align="center">
-  <img src="screens/keycloak-login.png" width="850" alt="Keycloak Login">
+  <img src="screens/user.png" width="850" alt="Keycloak Login">
 </p>
 
 ### 5. Keycloak Administration
@@ -156,7 +156,7 @@ Login interface provided by Keycloak for user authentication.
 Keycloak administration interface for managing users, roles, and realm configurations.
 
 <p align="center">
-  <img src="screens/keycloak-admin.png" width="850" alt="Keycloak Administration">
+  <img src="screens/admin.png" width="850" alt="Keycloak Administration">
 </p>
 
 ---
