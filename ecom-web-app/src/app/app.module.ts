@@ -6,6 +6,8 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { ProductsComponent } from './ui/products/products.component';
 import { CustomersComponent } from './ui/customers/customers.component';
+import { OrdersComponent } from './ui/orders/orders.component';
+import { OrderDetailsComponent } from './ui/order-details/order-details.component';
 
 function initializeKeycloak(keycloak: KeycloakService) {
   return () => keycloak.init({
@@ -18,7 +20,7 @@ function initializeKeycloak(keycloak: KeycloakService) {
 }
 
 @NgModule({
-  declarations: [AppComponent, ProductsComponent, CustomersComponent],
+  declarations: [AppComponent, ProductsComponent, CustomersComponent, OrdersComponent, OrderDetailsComponent],
   imports: [BrowserModule, AppRoutingModule, HttpClientModule, KeycloakAngularModule],
   providers: [{ provide: APP_INITIALIZER, useFactory: initializeKeycloak, multi: true, deps: [KeycloakService] }],
   bootstrap: [AppComponent]

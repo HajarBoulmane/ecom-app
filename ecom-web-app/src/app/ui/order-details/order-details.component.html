@@ -1,0 +1,30 @@
+<div class="p-3" *ngIf="orderDetails">
+  <div class="card">
+    <div class="card-header">Order details</div>
+    <div class="card-body">
+      <ul class="list-group mb-3">
+        <li class="list-group-item">Order ID: {{orderDetails.id}}</li>
+        <li class="list-group-item">Date: {{orderDetails.date | date:'dd/MM/yyyy'}}</li>
+        <li class="list-group-item">State: {{orderDetails.state}}</li>
+      </ul>
+      <table class="table">
+        <thead class="table-dark">
+          <tr><th>ID</th><th>Product</th><th>Price</th><th>Quantity</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let pi of orderDetails.productItems">
+            <td>{{pi.id}}</td>
+            <td>{{pi.product.name}}</td>
+            <td>{{pi.price | number:'0.2-2'}}</td>
+            <td>{{pi.quantity}}</td>
+            <td>{{pi.price * pi.quantity | number:'0.2-2'}}</td>
+          </tr>
+          <tr>
+            <th colspan="4">Total</th>
+            <th>{{getTotal(orderDetails) | number:'0.2-2'}}</th>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
