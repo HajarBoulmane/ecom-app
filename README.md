@@ -140,7 +140,7 @@ Displays the list of orders, including order ID, date, status, and number of pro
 Displays detailed information about a selected order, including its associated products and total amount.
 
 <p align="center">
-  <img src="screens/order_details.png" width="850" alt="Order Details">
+  <img src="screens/orders_details.png" width="850" alt="Order Details">
 </p>
 
 ### 4. Keycloak Authentication
